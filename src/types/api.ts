@@ -1,4 +1,4 @@
-import type { ApiParticipant, ApiRoom, ApiBoard } from "../api";
+import type { ApiParticipant, ApiRoom } from "../api";
 
 export interface Participant {
   id: string;
